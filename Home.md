@@ -12,11 +12,6 @@ Tämä repositry tulee sisältämään tehtävänannnon vaatimusmäärittelyä.
 
 *15.3.2017: OP MovieNight commences*
 
-# XXXX-palvelun vaatimusmäärittely
-
-
-![](https://upload.wikimedia.org/wikipedia/fi/5/5a/Pulttibois_james_potkukelkka.JPG)
-
 
 ### Tiedot
 
