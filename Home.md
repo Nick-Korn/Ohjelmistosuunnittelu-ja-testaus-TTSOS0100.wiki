@@ -17,7 +17,7 @@ Tämä repositry tulee sisältämään tehtävänannnon vaatimusmäärittelyä.
 
 * Nimimerkki
 * Versionumero 0.6.9
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](1.0-Vaatimusmaarittely)
 
 
 
