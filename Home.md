@@ -1,10 +1,16 @@
-Welcome to the repomies wiki!
+# Homepage
 
-TTOS0100 Kurssin harjoitustyö HT0
+ 
+Ohjelmistosuunnittelun harjoitustyö.
 
-Tämä on harjoitustyön etusivu
+### Tehtävän aihe: AMK OPN(opinnäytetyö) arviointityö
+
+Työntilaaja Karo Saharinen
+
+Tämä repositry tulee sisältämään tehtävänannnon vaatimusmäärittelyä.
 
 
+*15.3.2017: OP MovieNight commences*
 
 # XXXX-palvelun vaatimusmäärittely
 
