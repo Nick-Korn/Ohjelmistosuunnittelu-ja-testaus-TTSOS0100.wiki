@@ -1,1 +1,0 @@
-[#Takaisin vaatimusmäärittelyyn](1.0-Vaatimusmaarittely)
